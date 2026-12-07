@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mia Sole | Miami Lifestyle</title>
+<meta name="description" content="Mia Sole - Miami lifestyle, couple POVs, date nights & everyday chaos.">
+<meta property="og:title" content="Mia Sole | Miami Lifestyle">
+<meta property="og:description" content="Living the Florida dream 🌴">
+<meta property="og:image" content="avatar.jpg">
+<meta name="theme-color" content="#ff7a59">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#3a1730;
+    --soft:rgba(255,255,255,.72);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{min-height:100%}
+  body{
+    font-family:Inter,system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:
+      radial-gradient(120% 60% at 50% 115%, #ffd27a 0%, rgba(255,210,122,0) 60%),
+      linear-gradient(180deg,#5b2a6e 0%,#c2457a 38%,#ff7a59 72%,#ffb36b 100%);
+    background-attachment:fixed;
+    min-height:100vh;
+    display:flex;justify-content:center;
+    padding:56px 20px calc(40px + env(safe-area-inset-bottom));
+  }
+  main{width:100%;max-width:420px;text-align:center;position:relative}
+  /* sun */
+  .sun{
+    position:fixed;left:50%;bottom:-140px;transform:translateX(-50%);
+    width:360px;height:360px;border-radius:50%;
+    background:radial-gradient(circle,#fff1c4 0%,#ffd27a 45%,rgba(255,210,122,0) 70%);
+    opacity:.55;pointer-events:none;z-index:-1;
+  }
+  .avatar{
+    width:116px;height:116px;border-radius:50%;margin:0 auto 18px;
+    padding:4px;background:linear-gradient(135deg,#ffd27a,#ff7a59,#c2457a);
+    box-shadow:0 10px 30px rgba(58,23,48,.35);
+  }
+  .avatar div{
+    width:100%;height:100%;border-radius:50%;
+    background:#f7d9c9 center/cover no-repeat;
+    border:3px solid #fff3ea;
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Playfair Display',serif;font-style:italic;font-size:38px;color:#c2457a;
+  }
+  h1{
+    font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;
+    font-size:34px;color:#fff;letter-spacing:.3px;
+    text-shadow:0 2px 14px rgba(58,23,48,.35);
+  }
+  .tag{
+    margin-top:6px;font-size:13px;font-weight:600;letter-spacing:2.5px;
+    text-transform:uppercase;color:#ffe8d6;
+  }
+  .bio{
+    margin:16px auto 30px;font-size:15px;line-height:1.55;color:#fff;max-width:360px;text-wrap:balance;
+    text-shadow:0 1px 8px rgba(58,23,48,.3);
+  }
+  .links{display:flex;flex-direction:column;gap:14px}
+  a.btn{
+    display:flex;align-items:center;gap:14px;
+    padding:16px 18px;border-radius:18px;text-decoration:none;
+    background:var(--soft);color:var(--ink);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,.6);
+    box-shadow:0 8px 24px rgba(58,23,48,.18);
+    transition:transform .15s ease, box-shadow .15s ease;
+  }
+  a.btn:active{transform:scale(.98)}
+  @media (hover:hover){a.btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(58,23,48,.25)}}
+  a.btn.primary{
+    background:linear-gradient(135deg,#fff6ef 0%,#ffe1cf 100%);
+    border-color:#fff;
+  }
+  .icon{
+    flex:none;width:44px;height:44px;border-radius:12px;
+    display:flex;align-items:center;justify-content:center;font-size:22px;
+  }
+  .primary .icon{background:linear-gradient(135deg,#ff7a59,#c2457a);color:#fff}
+  .ig .icon{background:linear-gradient(135deg,#feda75,#d62976 55%,#4f5bd5)}
+  .ig .icon svg{width:24px;height:24px}
+  .txt{flex:1;text-align:left}
+  .txt b{display:block;font-size:16px}
+  .txt span{display:block;font-size:13px;opacity:.7;margin-top:2px}
+  .arrow{opacity:.45;font-size:18px}
+  footer{margin-top:34px;font-size:12px;color:rgba(255,255,255,.75)}
+</style>
+</head>
+<body>
+<div class="sun"></div>
+<main>
+  <div class="avatar"><div id="pic">M</div></div>
+  <h1>Mia Sole</h1>
+  <p class="tag">Miami Lifestyle 🌴</p>
+  <p class="bio">Couple POVs, date nights &amp; everyday chaos.<br>New reel daily - send one to your person 💌</p>
+
+  <nav class="links">
+    <a class="btn primary" href="https://www.fanvue.com/mi4_sole/fv-4" rel="noopener">
+      <span class="icon">💌</span>
+      <span class="txt"><b>My exclusive page</b><span>Behind the scenes, only on Fanvue</span></span>
+      <span class="arrow">›</span>
+    </a>
+    <a class="btn ig" href="https://www.instagram.com/mi4_sole/" rel="noopener">
+      <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff" stroke="none"/></svg></span>
+      <span class="txt"><b>Instagram</b><span>@mi4_sole</span></span>
+      <span class="arrow">›</span>
+    </a>
+  </nav>
+
+  <footer>© Mia Sole</footer>
+</main>
+<script>
+  // Shows avatar.jpg if it sits next to this file, otherwise keeps the "M" monogram
+  (function(){
+    var img=new Image();
+    img.onload=function(){var p=document.getElementById('pic');p.style.backgroundImage='url(avatar.jpg)';p.textContent='';};
+    img.src='avatar.jpg';
+  })();
+</script>
+</body>
+</html>
