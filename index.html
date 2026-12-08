@@ -87,8 +87,10 @@
   @media (hover:hover){.secondary:hover{background:rgba(239,228,214,.06)}}
 
   /* Postcard */
-  .postcard{margin:40px 20px 0;position:relative;border-radius:22px;overflow:hidden;aspect-ratio:3.56/1;
-    background:var(--beach) var(--ink-2)}
+  .postcard{margin:40px 20px 0;position:relative;border-radius:22px;overflow:hidden;aspect-ratio:960/500;
+    background:url("beach.webp") center/cover no-repeat,var(--ink-2)}
+  .postcard::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,47,56,0) 55%,rgba(14,47,56,.55) 100%)}
+  .postcard p{z-index:1}
   .postcard p{
     position:absolute;left:18px;bottom:12px;
     font-family:'Bodoni Moda',Didot,serif;font-style:italic;font-size:20px;color:#fff;
